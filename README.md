@@ -204,4 +204,4 @@ Year: 2026
 
 ## License
 
-This repository is released under the MIT License unless otherwise specified.
+This repository is released under the [MIT](https://github.com/Samuelson777/A-Framework-for-Independent-Human-Space-Travel-Using-Autonomous-Personal-Spacecraft/blob/main/LICENSE) License unless otherwise specified.
